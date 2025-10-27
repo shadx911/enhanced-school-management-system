@@ -435,32 +435,3 @@ main_window.mainloop()
 
 # Close database connection on exit
 conn.close()
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
