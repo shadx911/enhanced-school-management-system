@@ -1,3 +1,7 @@
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![CustomTkinter](https://img.shields.io/badge/CustomTkinter-Desktop-blue)
+
 # 🎓 Enhanced School Management System
 
 A modern desktop application built with **Python**, **CustomTkinter**, and **SQLite** to efficiently manage student records through a clean, intuitive, and user-friendly interface.
